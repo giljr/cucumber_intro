@@ -1,0 +1,25 @@
+ rails new friday_app
+ cd friday_app
+ 
+ rails generate controller Days index
+
+ bundle exec cucumber
+
+ sudo apt update
+ which google-chrome
+ sudo apt install -y chromium-browser
+
+
+ cucumber --init
+ cucumber
+
+ cd features/
+ touch is_it_friday_yet.feature
+
+ cd step_definitions/
+ touch is_it_friday_yet_steps.rb
+
+ cucumber
+
+ rails s
+ 

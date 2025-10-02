@@ -1,0 +1,10 @@
+<h1>Is it Friday yet?</h1>
+
+<p>Today is <strong><%= @today %></strong></p>
+<p>You should be told: <strong><%= @message %></strong></p>
+
+<form method="get" action="/is_it_friday">
+  <label>Pick a day:</label>
+  <input type="text" name="day" placeholder="e.g., Friday">
+  <button type="submit">Check</button>
+</form>
